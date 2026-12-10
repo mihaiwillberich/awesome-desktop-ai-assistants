@@ -175,6 +175,7 @@ AI assistants for live meeting capture, post-call summarization, action-item ext
 **Commercial**
 
 - **[Avoma](https://www.avoma.com)** 🌐 — Meeting lifecycle assistant covering scheduling, recording, transcription, and revenue intelligence.
+- [echo99](https://www.echo99.app/) - Records calls and turns them into speaker-labelled transcripts and meeting summaries on-device. *macOS.*
 - **[Fathom](https://fathom.video)** 🌐 — Free meeting recorder with AI summaries and CRM sync, popular as a Zoom companion.
 - **[Fireflies.ai](https://fireflies.ai)** 🌐 📱 — Multi-platform meeting bot with summaries, search, and integrations across CRMs.
 - **[Granola](https://granola.ai)** 🍎 🪟 — Note-first meeting assistant that augments your typed notes with AI-generated structure.
@@ -329,7 +330,7 @@ Cross-reference of common desktop workflows to representative tools. Many tools 
 
 **Coding** — [Cursor](https://cursor.com), [Windsurf](https://windsurf.com), [Continue.dev](https://continue.dev), [GitHub Copilot](https://github.com/features/copilot), [Aider](https://aider.chat).
 
-**Meetings** — [Granola](https://granola.ai), [Fireflies.ai](https://fireflies.ai), [Otter.ai](https://otter.ai), [Fathom](https://fathom.video).
+**Meetings** — [Granola](https://granola.ai), [Fireflies.ai](https://fireflies.ai), [Otter.ai](https://otter.ai), [Fathom](https://fathom.video), [echo99](https://www.echo99.app/).
 
 **Local / offline** — [Ollama](https://ollama.com), [LM Studio](https://lmstudio.ai), [Jan](https://jan.ai), [GPT4All](https://www.nomic.ai/gpt4all).
 
@@ -345,7 +346,7 @@ Cross-reference of common desktop workflows to representative tools. Many tools 
 
 Cross-reference by operating system. Where the same product is available on multiple platforms, it appears in each list.
 
-**macOS-only** — [Aiko](https://sindresorhus.com/aiko), [Alfred](https://www.alfredapp.com), [AnyBox](https://anybox.app), [Apple Intelligence](https://www.apple.com/apple-intelligence/), [BoltAI](https://boltai.com), [Crade](https://crade.ai), [Dottie](https://dottie.ai), [Friday](https://friday.app), [Frizz](https://frizz.ai), [HelloPushpin](https://www.hellopushpin.com), [MacGPT](https://www.macgpt.com), [MacWhisper](https://goodsnooze.gumroad.com/l/macwhisper), [Sigma AI Browser](https://www.sigmaos.com), [Spotlight](https://support.apple.com/guide/mac-help/search-with-spotlight-mchlp1008/mac), [Superwhisper](https://superwhisper.com).
+**macOS-only** — [Aiko](https://sindresorhus.com/aiko), [Alfred](https://www.alfredapp.com), [AnyBox](https://anybox.app), [Apple Intelligence](https://www.apple.com/apple-intelligence/), [BoltAI](https://boltai.com), [Crade](https://crade.ai), [Dottie](https://dottie.ai), [echo99](https://www.echo99.app/), [Friday](https://friday.app), [Frizz](https://frizz.ai), [HelloPushpin](https://www.hellopushpin.com), [MacGPT](https://www.macgpt.com), [MacWhisper](https://goodsnooze.gumroad.com/l/macwhisper), [Sigma AI Browser](https://www.sigmaos.com), [Spotlight](https://support.apple.com/guide/mac-help/search-with-spotlight-mchlp1008/mac), [Superwhisper](https://superwhisper.com).
 
 **Windows-only** — Very few — most "Windows-first" tools also ship on macOS. [Microsoft Copilot Vision](https://www.microsoft.com/copilot) is the most prominent Windows-tied AI assistant beyond OS-level Copilot integration.
 
