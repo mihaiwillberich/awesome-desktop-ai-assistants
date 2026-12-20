@@ -1,4 +1,5 @@
 name,category,url,description,tags
+Notchi,Floating bar / hotkey assistants,https://notch.website/,"Local-first personal AI in the Mac notch/menu bar with memory, reminders, web search, and 50+ app connections.",open-source|macos
 Witsy,Floating bar / hotkey assistants,https://witsyai.com,Cross-platform desktop AI assistant with BYOK support for multiple model providers and a floating prompt anchor.,open-source|macos|windows|linux
 Alfred,Floating bar / hotkey assistants,https://www.alfredapp.com,Long-running macOS launcher with a workflow ecosystem and third-party AI extensions that turn it into a hotkey-driven assistant.,macos
 AnyBox,Floating bar / hotkey assistants,https://anybox.app,Clipboard and bookmark manager with AI summarization and tagging accessible via a global hotkey.,macos

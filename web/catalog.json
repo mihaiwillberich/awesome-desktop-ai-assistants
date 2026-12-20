@@ -1,6 +1,16 @@
 [
   {
-    "name": "Witsy",
+    "name": "Notchi",
+    "category": "Floating bar / hotkey assistants",
+    "url": "https://notch.website/",
+    "description": "Local-first personal AI in the Mac notch/menu bar with memory, reminders, web search, and 50+ app connections.",
+    "tags": [
+      "open-source",
+      "macos"
+      ]
+    },
+    {
+      "name": "Witsy",
     "category": "Floating bar / hotkey assistants",
     "url": "https://witsyai.com",
     "description": "Cross-platform desktop AI assistant with BYOK support for multiple model providers and a floating prompt anchor.",

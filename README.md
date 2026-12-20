@@ -6,7 +6,7 @@ Curated by the community. This list aims for neutrality: products are described 
 
 Scope: native desktop apps and installable web apps on macOS, Windows, and Linux. Mobile-only and browser-extension-only products are mentioned for context but kept in their own short sections so they don't crowd out the main desktop catalog.
 
-**Last verified:** May 2026.
+**Last verified:** December 2026.
 
 **Legend:** 🍎 macOS · 🪟 Windows · 🐧 Linux · 🌐 Web · 📱 Mobile · 🔓 Open source · 🇪🇺 EU-hosted
 
@@ -59,7 +59,8 @@ Always-available helpers that live in a floating window, menu bar, or toolbar ov
 
 **Open source / freely modifiable**
 
-- **[Witsy](https://witsyai.com)** 🔓 🍎 🪟 🐧 — Cross-platform desktop AI assistant with BYOK support for multiple model providers and a floating prompt anchor.
+- **[Notchi](https://notch.website/)** 🔓 🍎 — Local-first personal AI in the Mac notch/menu bar with memory, reminders, web search, and 50+ app connections.
+ - **[Witsy](https://witsyai.com)** 🔓 🍎 🪟 🐧 — Cross-platform desktop AI assistant with BYOK support for multiple model providers and a floating prompt anchor.
 
 **Commercial**
 
@@ -361,7 +362,7 @@ Cross-reference of common desktop workflows to representative tools. Many tools 
 
 ## Tools by license
 
-**Open source (MIT, Apache 2.0, AGPL, or similar)** — [Aider](https://aider.chat), [Anytype](https://anytype.io), [AnythingLLM](https://anythingllm.com), [Brave Leo](https://brave.com/leo/), [Chatbot UI](https://github.com/mckaywrigley/chatbot-ui), [Cline](https://cline.bot), [Continue.dev](https://continue.dev), [GPT4All](https://www.nomic.ai/gpt4all), [Hugging Chat](https://huggingface.co/chat), [Jan](https://jan.ai), [KoboldAI](https://github.com/KoboldAI/KoboldAI-Client), [LibreChat](https://www.librechat.ai), [LM Studio](https://lmstudio.ai) (free tier, closed-source UI), [LocalAI](https://localai.io), [Logseq](https://logseq.com), [n8n](https://n8n.io) (fair-code), [Ollama](https://ollama.com), [OpenHands](https://github.com/All-Hands-AI/OpenHands), [OpenWebUI](https://openwebui.com), [Orkas](https://orkas.ai/), [OSTUM Desktop](https://ranis2023.github.io/ostum-desktop/en/), [text-generation-webui](https://github.com/oobabooga/text-generation-webui), [Ueli](https://ueli.app), [Whisper.cpp](https://github.com/ggerganov/whisper.cpp), [Witsy](https://witsyai.com).
+**Open source (MIT, Apache 2.0, AGPL, or similar)** — [Aider](https://aider.chat), [Anytype](https://anytype.io), [AnythingLLM](https://anythingllm.com), [Brave Leo](https://brave.com/leo/), [Chatbot UI](https://github.com/mckaywrigley/chatbot-ui), [Cline](https://cline.bot), [Continue.dev](https://continue.dev), [GPT4All](https://www.nomic.ai/gpt4all), [Hugging Chat](https://huggingface.co/chat), [Jan](https://jan.ai), [KoboldAI](https://github.com/KoboldAI/KoboldAI-Client), [LibreChat](https://www.librechat.ai), [LM Studio](https://lmstudio.ai) (free tier, closed-source UI), [LocalAI](https://localai.io), [Logseq](https://logseq.com), [n8n](https://n8n.io) (fair-code), [Notchi](https://notch.website/), [Ollama](https://ollama.com), [OpenHands](https://github.com/All-Hands-AI/OpenHands), [OpenWebUI](https://openwebui.com), [Orkas](https://orkas.ai/), [OSTUM Desktop](https://ranis2023.github.io/ostum-desktop/en/), [text-generation-webui](https://github.com/oobabooga/text-generation-webui), [Ueli](https://ueli.app), [Whisper.cpp](https://github.com/ggerganov/whisper.cpp), [Witsy](https://witsyai.com).
 
 **Commercial closed-source** — most products in this list, including [AtAt](https://atatapp.com/), [ChatGPT Desktop](https://openai.com/chatgpt/desktop/), [Claude Desktop](https://claude.ai/download), [Cursor](https://cursor.com), [Highlight AI](https://highlightai.com), [Jarvis](https://getjarvis.eu), [Raycast AI](https://raycast.com/ai), [Remio](https://remio.ai), [Superhuman](https://superhuman.com/ai), [Wispr Flow](https://wisprflow.ai), [Windsurf](https://windsurf.com), and others.
 
@@ -371,7 +372,7 @@ Cross-reference of common desktop workflows to representative tools. Many tools 
 
 Cross-reference by operating system. Where the same product is available on multiple platforms, it appears in each list.
 
-**macOS-only** — [Aiko](https://sindresorhus.com/aiko), [Alfred](https://www.alfredapp.com), [AnyBox](https://anybox.app), [Apple Intelligence](https://www.apple.com/apple-intelligence/), [AtAt](https://atatapp.com/), [BoltAI](https://boltai.com), [Crade](https://crade.ai), [Dottie](https://dottie.ai), [echo99](https://www.echo99.app/), [Friday](https://friday.app), [Frizz](https://frizz.ai), [HelloPushpin](https://www.hellopushpin.com), [MacGPT](https://www.macgpt.com), [MacWhisper](https://goodsnooze.gumroad.com/l/macwhisper), [Sigma AI Browser](https://www.sigmaos.com), [Spotlight](https://support.apple.com/guide/mac-help/search-with-spotlight-mchlp1008/mac), [Superwhisper](https://superwhisper.com).
+**macOS-only** — [Aiko](https://sindresorhus.com/aiko), [Alfred](https://www.alfredapp.com), [AnyBox](https://anybox.app), [Apple Intelligence](https://www.apple.com/apple-intelligence/), [AtAt](https://atatapp.com/), [BoltAI](https://boltai.com), [Crade](https://crade.ai), [Dottie](https://dottie.ai), [echo99](https://www.echo99.app/), [Friday](https://friday.app), [Frizz](https://frizz.ai), [HelloPushpin](https://www.hellopushpin.com), [MacGPT](https://www.macgpt.com), [MacWhisper](https://goodsnooze.gumroad.com/l/macwhisper), [Notchi](https://notch.website/), [Sigma AI Browser](https://www.sigmaos.com), [Spotlight](https://support.apple.com/guide/mac-help/search-with-spotlight-mchlp1008/mac), [Superwhisper](https://superwhisper.com).
 
 **Windows-only** — Very few — most "Windows-first" tools also ship on macOS. [Microsoft Copilot Vision](https://www.microsoft.com/copilot) is the most prominent Windows-tied AI assistant beyond OS-level Copilot integration. [OSTUM Desktop](https://ranis2023.github.io/ostum-desktop/en/) runs on Windows 10 and 11.
 
