@@ -186,6 +186,7 @@ Note apps and personal knowledge tools with AI generation, summarization, retrie
 - **[Notion AI](https://www.notion.so/product/ai)** 🍎 🪟 🌐 — AI features inside the Notion workspace for writing, Q&A, and database actions.
 - **[Reflect](https://reflect.app)** 🍎 🪟 📱 — Daily-note app with built-in GPT-powered chat and backlinks.
 - **[Remio](https://remio.ai)** 🍎 🪟 — Searches files, webpages, meeting notes and other saved context with local or cloud models.
+- **[ReMynd](https://remyndai.com)** 🍎 — macOS app with local photographic memory for you and your AI agents, local transcription and MCP support.
 - **[Roam Research](https://roamresearch.com)** 🌐 — Bidirectional-linking outliner with first-party AI add-ons and many community AI extensions.
 - **[Saner.AI](https://saner.ai)** 🍎 🪟 — Personal memory assistant that builds a knowledge graph from your notes, chats, and connected apps.
 - **[Screenpipe](https://screenpipe.com)** 🍎 🪟 🐧 — Captures screen and audio locally for AI search, with optional cloud features that can transmit context.
