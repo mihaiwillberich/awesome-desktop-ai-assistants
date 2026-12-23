@@ -97,6 +97,7 @@ Native desktop clients oriented around a conversational chat interface, typicall
 - **[Claude Desktop](https://claude.ai/download)** 🍎 🪟 — Anthropic's native client with Model Context Protocol (MCP) support and local tool integration.
 - **[Gemini Desktop](https://gemini.google.com)** 🍎 🪟 🌐 — Google's Gemini available as an installable web app with native shortcuts and OS-level summon.
 - **[Krea Chat](https://www.krea.ai)** 🌐 — Creative-tools workspace with a chat front-end for image, video, and edit workflows.
+- **[Minotauris](https://www.minotauris.app)** 🍎 🪟 🐧 — Free desktop MCP client where extensions add tools, panels, windows and themes.
 - **[Mistral Le Chat](https://chat.mistral.ai)** 🇪🇺 🌐 📱 — Mistral's flagship chat experience, web-first with native mobile apps and an installable PWA on desktop.
 - **[Perplexity Desktop](https://www.perplexity.ai/download)** 🍎 🪟 — Search-grounded answer engine with a native desktop client and Comet browser.
 - **[Pi](https://pi.ai)** 🌐 📱 — Inflection AI's conversational assistant with installable web app for desktop and dedicated mobile clients.

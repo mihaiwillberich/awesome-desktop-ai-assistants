@@ -250,6 +250,17 @@
     ]
   },
   {
+    "name": "Minotauris",
+    "category": "Chat-style desktop apps",
+    "url": "https://www.minotauris.app",
+    "description": "Free desktop MCP client where extensions add tools, panels, windows and themes.",
+    "tags": [
+      "macos",
+      "windows",
+      "linux"
+    ]
+  },
+  {
     "name": "Mistral Le Chat",
     "category": "Chat-style desktop apps",
     "url": "https://chat.mistral.ai",
