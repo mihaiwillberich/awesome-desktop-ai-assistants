@@ -1183,6 +1183,16 @@
     ]
   },
   {
+    "name": "Nothing",
+    "category": "Open source / self-hosted",
+    "url": "https://navdeesh-official.github.io/Nothing/",
+    "description": "Runs local GGUF models, offline Whisper speech, document Q&A, image generation, Computer Use, and an MCP server.",
+    "tags": [
+      "open-source",
+      "windows"
+    ]
+  },
+  {
     "name": "OpenWebUI",
     "category": "Open source / self-hosted",
     "url": "https://openwebui.com",
