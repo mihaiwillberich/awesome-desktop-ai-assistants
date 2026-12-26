@@ -260,6 +260,7 @@ Projects with permissive licenses or self-hostable architectures so the operator
 - **[Jan](https://jan.ai)** 🔓 🍎 🪟 🐧 — Open-source ChatGPT-alternative with built-in local model serving and remote provider keys.
 - **[KoboldAI](https://github.com/KoboldAI/KoboldAI-Client)** 🔓 🍎 🪟 🐧 — Long-running open-source local AI client originally focused on story generation, now with chat modes.
 - **[LibreChat](https://www.librechat.ai)** 🔓 🌐 — Self-hostable, multi-provider clone of ChatGPT with plugins, presets, and multi-user auth.
+- **[Nothing](https://navdeesh-official.github.io/Nothing/)** 🔓 🪟 — Runs local GGUF models, offline Whisper speech, document Q&A, image generation, Computer Use, and an MCP server.
 - **[OpenWebUI](https://openwebui.com)** 🔓 🌐 — Polished web UI for Ollama and OpenAI-compatible backends, runnable in Docker on any desktop.
 - **[Orkas](https://orkas.ai/)** 🔓 🍎 🪟 — Coordinates specialist AI agents through a desktop chat workspace.
 - **[OSTUM Desktop](https://ranis2023.github.io/ostum-desktop/en/)** 🔓 🪟 — Runs a local model for chat, photo analysis and document review on Windows.
